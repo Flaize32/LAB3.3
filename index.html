@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADEi University | Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <header>
+            <h1>ADEi University</h1>
+            <p>Digital Registrar Overhaul - Enrollment Form</p>
+        </header>
+
+        <form action="#" method="post">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="grid-row four-cols">
+                    <div class="field">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="fname" required>
+                    </div>
+                    <div class="field">
+                        <label for="mname">Middle Name</label>
+                        <input type="text" id="mname" name="mname">
+                    </div>
+                    <div class="field">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lname" required>
+                    </div>
+                    <div class="field">
+                        <label for="suffix">Suffix</label>
+                        <input type="text" id="suffix" name="suffix" placeholder="Jr./III">
+                    </div>
+                </div>
+
+                <div class="grid-row three-cols">
+                    <div class="field">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" onkeydown="return false" required>
+                    </div>
+                    <div class="field">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="" disabled selected>--Select--</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="non-binary">Non-binary</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="nationality">Nationality</label>
+                        <select id="nationality" name="nationality">
+                            <option value="filipino">Filipino</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="religion">Religion</label>
+                    <input type="text" id="religion" name="religion">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Details</legend>
+                <div class="grid-row three-cols">
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" name="mobile" placeholder="09XXXXXXXXX" 
+                               maxlength="11" oninput="this.value = this.value.replace(/[^0-9]/g, '');" required>
+                    </div>
+                    <div class="field">
+                        <label for="landline">Landline</label>
+                        <input type="tel" id="landline" name="landline" 
+                               maxlength="11" oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+                    </div>
+                </div>
+                <div class="grid-row address-grid">
+                    <div class="field"><label>Street</label><input type="text" name="street"></div>
+                    <div class="field"><label>Barangay</label><input type="text" name="brgy"></div>
+                    <div class="field"><label>City</label><input type="text" name="city"></div>
+                    <div class="field"><label>Province</label><input type="text" name="province"></div>
+                    <div class="field">
+                        <label>Zip Code</label>
+                        <input type="text" name="zip" maxlength="4" 
+                               oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic History</legend>
+                <h3>Grade School</h3>
+                <div class="grid-row school-row">
+                    <div class="field"><label>School Name</label><input type="text" name="gs_name"></div>
+                    <div class="field"><label>Year Graduated</label><input type="number" min="1900" max="2026"></div>
+                </div>
+                <div class="field"><label>School Address</label><input type="text" name="gs_addr"></div>
+
+                <hr>
+                <h3>Junior High School</h3>
+                <div class="grid-row school-row">
+                    <div class="field"><label>School Name</label><input type="text" name="jhs_name"></div>
+                    <div class="field"><label>Year Graduated</label><input type="number" min="1900" max="2026"></div>
+                </div>
+                <div class="field"><label>School Address</label><input type="text" name="jhs_addr"></div>
+
+                <hr>
+                <h3>Senior High School</h3>
+                <div class="grid-row three-cols">
+                    <div class="field"><label>School Name</label><input type="text" name="shs_name"></div>
+                    <div class="field"><label>Year Graduated</label><input type="number" min="1900" max="2026"></div>
+                    <div class="field"><label>Grade Average</label><input type="number" step="0.01"></div>
+                </div>
+                <div class="field"><label>School Address</label><input type="text" name="shs_addr"></div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Enrollment Choices</legend>
+                
+                <div class="radio-section">
+                    <label class="section-title">Academic Level:</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="level" value="Undergraduate"> Undergraduate</label>
+                        <label><input type="radio" name="level" value="Graduate"> Graduate</label>
+                    </div>
+                </div>
+
+                <div class="radio-section">
+                    <label class="section-title">Semester:</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="semester" value="1st"> 1st Semester</label>
+                        <label><input type="radio" name="semester" value="2nd"> 2nd Semester</label>
+                    </div>
+                </div>
+
+                <div class="radio-section">
+                    <label class="section-title">Campus:</label>
+                    <div class="radio-options">
+                        <label><input type="radio" name="campus" value="Manila"> Manila</label>
+                        <label><input type="radio" name="campus" value="Quezon City"> Quezon City</label>
+                    </div>
+                </div>
+
+                <div class="grid-row">
+                    <div class="field">
+                        <label for="dept-select">College Department</label>
+                        <select name="dept" id="dept-select">
+                            <option value="" disabled selected>--Select Department--</option>
+                            <option value="College of Engineering and Architecture">College of Engineering and Architecture</option>
+                            <option value="College of Computer Studies">College of Computer Studies</option>
+                            <option value="College of Business Education">College of Business Education</option>
+                            <option value="College of Arts">College of Arts</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="program-select">Degree Program</label>
+                        <select name="program" id="program-select">
+                            <option value="" disabled selected>--Select Program--</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Submit Registration</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
